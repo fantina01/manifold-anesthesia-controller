@@ -1,0 +1,21 @@
+# Unpinned list of the packages the notebook imports (Google Colab, Python 3).
+# For exact reproducibility run `pip freeze > requirements.lock` in the Colab session that produced your results and commit that file.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+torchdiffeq
+umap-learn
+ripser
+persim
+mne
+h5py
+mat73
+pynwb
+vitaldb
+gymnasium
+stable-baselines3
+pyyaml
+threadpoolctl
